@@ -1,0 +1,5 @@
+<resources>
+    <color name="green_good">#1B5E20</color>
+    <color name="yellow_ok">#F57F17</color>
+    <color name="red_bad">#B71C1C</color>
+</resources>
